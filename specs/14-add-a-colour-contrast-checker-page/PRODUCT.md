@@ -34,7 +34,7 @@ A small static page at `contrast/` that tells anyone choosing text and backgroun
    - AAA large text, 4.5:1.
 
    A result passes when the exact, unrounded ratio is greater than or equal to its threshold.
-9. A sample shows text in the chosen text colour on the chosen background colour. It includes a normal-size line and a large-size line (at least 24px, or 18.66px bold, the WCAG large-text sizes).
+9. A sample shows text in the chosen text colour on the chosen background colour. It includes a normal-size line and a large-size line (at least 26px, or 18.66px bold, the WCAG large-text sizes).
 10. The page's own controls and results don't use the chosen colours. They keep a fixed, readable style, so a bad pair can't make the checker unreadable. Only the sample uses the chosen colours.
 11. Everything can be done with the keyboard alone, in a logical tab order, with a visible focus indicator on each control.
 12. With a screen reader: every input has a programmatic label; error messages are tied to their field; the ratio and the four results are in a live region that announces the new result politely after a change; the sample is described as a sample, with the colours stated in text.
