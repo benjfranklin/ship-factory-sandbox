@@ -1,0 +1,16 @@
+{
+  "name": "units-converter",
+  "version": "0.1.0",
+  "description": "A small units converter: a library and a CLI.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "picocolors": "1.1.1"
+  }
+}
