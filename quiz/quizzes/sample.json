@@ -1,0 +1,39 @@
+{
+  "title": "Party warm-up",
+  "questions": [
+    {
+      "type": "choice",
+      "text": "Which planet is known as the Red Planet?",
+      "options": ["Venus", "Mars", "Jupiter", "Mercury"],
+      "correct": 1,
+      "timeLimit": 15
+    },
+    {
+      "type": "truefalse",
+      "text": "A group of crows is called a murder.",
+      "options": ["True", "False"],
+      "correct": 0,
+      "timeLimit": 10
+    },
+    {
+      "type": "choice",
+      "text": "How many continents are there?",
+      "options": ["5", "6", "7"],
+      "correct": 2
+    },
+    {
+      "type": "truefalse",
+      "text": "The Great Wall of China is visible from the Moon with the naked eye.",
+      "options": ["True", "False"],
+      "correct": 1,
+      "timeLimit": 10
+    },
+    {
+      "type": "choice",
+      "text": "Which of these is the largest ocean?",
+      "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+      "correct": 3,
+      "timeLimit": 15
+    }
+  ]
+}

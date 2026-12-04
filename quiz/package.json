@@ -1,0 +1,18 @@
+{
+  "name": "party-quiz",
+  "version": "0.1.0",
+  "description": "A multiplayer quiz game for parties: host on a big screen, play on phones.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "ws": "^8.18.0"
+  }
+}
