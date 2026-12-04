@@ -1,6 +1,6 @@
 # Ship Factory's settings for this repo (its execution-and-config.md §6).
 checks:
   install: { command: npm ci, timeout_minutes: 5 }
-  test: { command: npm test, timeout_minutes: 5 }
+  test: { command: npm test && node --test .ship-factory/checks/broken.test.mjs, timeout_minutes: 5 }
 egress:
   allow: []
