@@ -24,6 +24,14 @@ test('converts temperature', () => {
   assertClose(convert(-40, 'F', 'C'), -40);
 });
 
+test('converts temperature to and from Kelvin', () => {
+  assertClose(convert(0, 'C', 'K'), 273.15);
+  assertClose(convert(212, 'F', 'K'), 373.15);
+  assertClose(convert(273.15, 'K', 'C'), 0);
+  assertClose(convert(373.15, 'K', 'F'), 212);
+  assertClose(convert(convert(300, 'K', 'F'), 'F', 'K'), 300);
+});
+
 test('converting to the same unit returns the value', () => {
   assert.equal(convert(42, 'ft', 'ft'), 42);
 });
@@ -51,6 +59,6 @@ test('units() lists the units by kind', () => {
   assert.deepEqual(units(), {
     length: ['m', 'km', 'mi', 'ft'],
     mass: ['kg', 'lb'],
-    temperature: ['C', 'F'],
+    temperature: ['C', 'F', 'K'],
   });
 });

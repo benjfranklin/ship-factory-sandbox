@@ -7,7 +7,7 @@ It converts between units of the same kind:
 |---|---|
 | length | `m`, `km`, `mi`, `ft` |
 | mass | `kg`, `lb` |
-| temperature | `C`, `F` |
+| temperature | `C`, `F`, `K` |
 
 This is Ship Factory's sandbox repo, which the factory uses for its live runs.
 
@@ -38,7 +38,7 @@ Set `NO_COLOR=1` to turn colour off.
 import { convert, units } from './src/convert.js';
 
 convert(1, 'mi', 'km'); // 1.609344
-units(); // { length: ['m', 'km', 'mi', 'ft'], mass: ['kg', 'lb'], temperature: ['C', 'F'] }
+units(); // { length: ['m', 'km', 'mi', 'ft'], mass: ['kg', 'lb'], temperature: ['C', 'F', 'K'] }
 ```
 
 `convert` throws a `RangeError` for an unknown unit or a conversion across kinds.

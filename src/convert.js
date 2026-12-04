@@ -31,6 +31,11 @@ const UNITS = {
     toBase: (value) => ((value - 32) * 5) / 9,
     fromBase: (value) => (value * 9) / 5 + 32,
   },
+  K: {
+    kind: 'temperature',
+    toBase: (value) => value - 273.15,
+    fromBase: (value) => value + 273.15,
+  },
 };
 
 function lookup(name) {
